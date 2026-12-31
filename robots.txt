@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insangbul.com/sitemap.xml
